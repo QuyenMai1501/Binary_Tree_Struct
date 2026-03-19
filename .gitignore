@@ -1,0 +1,38 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# Air live-reload
+tmp/
+.air/
+build/
+dist/
+air_errors.txt
+build-errors.log
+
+# Dependency folders (nếu bạn dùng vendor/)
+vendor/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-*
+.DS_Store
+Thumbs.db
+
+# Coverage
+*.coverprofile
+coverage.txt
+coverage.html
